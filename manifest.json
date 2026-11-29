@@ -9,6 +9,16 @@
    "lang": "ar",
    "size": 24343433,
    "url": "books/jami_abwab-1.bin"
+  },
+  {
+   "id": "bhutvi_tafsir",
+   "ver": 2,
+   "title": "مذكرة في تفسير القرآن الكريم — مستفادة من تفسير الحافظ عبد السلام بهتوي",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ar",
+   "size": 16581227,
+   "url": "books/bhutvi_tafsir-2.bin",
+   "after": "tafsir"
   }
  ],
  "hide": [],
@@ -19,7 +29,13 @@
   "extra_04",
   "extra_02",
   "extra_11",
-  "more_01"
+  "more_01",
+  "bhutvi_tafsir"
  ],
- "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d"
+ "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d",
+ "codes": {
+  "ad13c2c8e7a064ab6572b325efbb1b37b006dd26f8a43920ad077178e991b147": [
+   "bhutvi_tafsir"
+  ]
+ }
 }
