@@ -2,15 +2,6 @@
  "v": 1,
  "books": [
   {
-   "id": "jami_abwab",
-   "ver": 1,
-   "title": "الجامع لأبواب الصرف بشواهد الكتاب والسنة — كامل",
-   "cat": "الصرف",
-   "lang": "ar",
-   "size": 24343433,
-   "url": "books/jami_abwab-1.bin"
-  },
-  {
    "id": "bhutvi_tafsir",
    "ver": 2,
    "title": "مذكرة في تفسير القرآن الكريم — مستفادة من تفسير الحافظ عبد السلام بهتوي",
@@ -19,6 +10,43 @@
    "size": 16581227,
    "url": "books/bhutvi_tafsir-2.bin",
    "after": "tafsir"
+  },
+  {
+   "id": "tadrib_siyagh",
+   "ver": 1,
+   "title": "تدريبات الصيغ والتصاريف على وزن فَعَلَ يَفْعُلُ",
+   "cat": "الصرف",
+   "lang": "ar",
+   "size": 216969,
+   "url": "books/tadrib_siyagh-1.bin",
+   "after": "jami_abwab"
+  },
+  {
+   "id": "jami_abwab",
+   "ver": 2,
+   "title": "الجامع لأبواب الصرف بشواهد الكتاب والسنة — كامل",
+   "cat": "الصرف",
+   "lang": "ar",
+   "size": 27385031,
+   "url": "books/jami_abwab-2.bin"
+  },
+  {
+   "id": "tasarif",
+   "ver": 1,
+   "title": "جامع التصاريف في علم التصريف",
+   "cat": "الصرف",
+   "lang": "ar",
+   "size": 6198561,
+   "url": "books/tasarif-1.bin"
+  },
+  {
+   "id": "more_02",
+   "ver": 1,
+   "title": "الصرف الميسر — المستوى الأول",
+   "cat": "الصرف",
+   "lang": "ar",
+   "size": 715321,
+   "url": "books/more_02-1.bin"
   }
  ],
  "hide": [],

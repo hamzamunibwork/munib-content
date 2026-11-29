@@ -33,6 +33,38 @@
    "title": "Part One: Introduction"
   },
   {
+   "id": "p2",
+   "lang": "ar",
+   "ver": 1,
+   "hash": "6369d6c7b5bd7c05",
+   "url": "books/ar_p2.bin",
+   "title": "الجزء الثاني: الصرف"
+  },
+  {
+   "id": "p2",
+   "lang": "ps",
+   "ver": 1,
+   "hash": "735423ca3bfaa7d8",
+   "url": "books/ps_p2.bin",
+   "title": "دویمه برخه: صرف"
+  },
+  {
+   "id": "p2",
+   "lang": "fa",
+   "ver": 1,
+   "hash": "b12efcf32243fb2c",
+   "url": "books/fa_p2.bin",
+   "title": "بخش دوم: صرف"
+  },
+  {
+   "id": "p2",
+   "lang": "en",
+   "ver": 1,
+   "hash": "f58bd11c80ad3176",
+   "url": "books/en_p2.bin",
+   "title": "Part Two: Sarf"
+  },
+  {
    "id": "p6",
    "lang": "ar",
    "ver": 1,
