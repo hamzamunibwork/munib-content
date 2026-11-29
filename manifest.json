@@ -2,16 +2,6 @@
  "v": 1,
  "books": [
   {
-   "id": "bhutvi_tafsir",
-   "ver": 2,
-   "title": "مذكرة في تفسير القرآن الكريم — مستفادة من تفسير الحافظ عبد السلام بهتوي",
-   "cat": "التفسير وعلوم القرآن",
-   "lang": "ar",
-   "size": 16581227,
-   "url": "books/bhutvi_tafsir-2.bin",
-   "after": "tafsir"
-  },
-  {
    "id": "tadrib_siyagh",
    "ver": 1,
    "title": "تدريبات الصيغ والتصاريف على وزن فَعَلَ يَفْعُلُ",
@@ -47,6 +37,88 @@
    "lang": "ar",
    "size": 715321,
    "url": "books/more_02-1.bin"
+  },
+  {
+   "id": "bhutvi_tafsir",
+   "ver": 3,
+   "title": "مذكرة في تفسير القرآن الكريم — مستفادة من تفسير الحافظ عبد السلام بهتوي",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ar",
+   "size": 16589951,
+   "url": "books/bhutvi_tafsir-3.bin",
+   "after": "tafsir"
+  },
+  {
+   "id": "fatawa_muyassara",
+   "ver": 2,
+   "title": "الفتاوى الميسّرة في ضوء الكتاب والسنة",
+   "cat": "الفقه والفتاوى",
+   "lang": "ar",
+   "size": 3821582,
+   "url": "books/fatawa_muyassara-2.bin"
+  },
+  {
+   "id": "lang_english_ar",
+   "ver": 2,
+   "title": "الإنجليزية على منهج النحو والصرف العربي",
+   "cat": "تعليم اللغات",
+   "lang": "ar",
+   "size": 358986,
+   "url": "books/lang_english_ar-2.bin"
+  },
+  {
+   "id": "lang_english_ps",
+   "ver": 2,
+   "title": "انګرېزي د عربي نحوې او صرف پر طریقه",
+   "cat": "تعليم اللغات",
+   "lang": "ps",
+   "size": 364046,
+   "url": "books/lang_english_ps-2.bin"
+  },
+  {
+   "id": "lang_english_fa",
+   "ver": 2,
+   "title": "انگلیسی بر روش نحو و صرف عربی",
+   "cat": "تعليم اللغات",
+   "lang": "fa",
+   "size": 366833,
+   "url": "books/lang_english_fa-2.bin"
+  },
+  {
+   "id": "lang_arabic_ar",
+   "ver": 2,
+   "title": "تعليم اللغة العربية حسب القواعد الصرفية والنحوية والبلاغية",
+   "cat": "تعليم اللغات",
+   "lang": "ar",
+   "size": 2611579,
+   "url": "books/lang_arabic_ar-2.bin"
+  },
+  {
+   "id": "lang_arabic_ps",
+   "ver": 2,
+   "title": "د صرفي او نحوي قواعدو مطابق د عربي ژبې زده کړه",
+   "cat": "تعليم اللغات",
+   "lang": "ps",
+   "size": 2663985,
+   "url": "books/lang_arabic_ps-2.bin"
+  },
+  {
+   "id": "lang_arabic_fa",
+   "ver": 2,
+   "title": "آموزش زبان عربی بر اساس قواعد صرف و نحو",
+   "cat": "تعليم اللغات",
+   "lang": "fa",
+   "size": 2654050,
+   "url": "books/lang_arabic_fa-2.bin"
+  },
+  {
+   "id": "lang_arabic_en",
+   "ver": 2,
+   "title": "Learning Arabic through Its Morphology and Syntax",
+   "cat": "تعليم اللغات",
+   "lang": "en",
+   "size": 2588214,
+   "url": "books/lang_arabic_en-2.bin"
   }
  ],
  "hide": [],

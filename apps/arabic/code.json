@@ -1,9 +1,14 @@
 {
  "owner": "1bb2fc9dc8d961208d7955174a614df89df8e6056493d974fcbf57bc06198f98",
- "ver": "2",
- "url": "code/2.bin",
+ "ver": "5",
+ "url": "code/5.bin",
  "shell": "1.2.0",
- "sha": "2bcf15d121d28f4e7cfc3e8e2cd6fef5300847dd9943f808ca4924561800189d",
- "note": "واجهة جديدة للرئيسة، والسحب بين الدروس، وفهرس أسهل",
- "data": []
+ "sha": "43d5c583a466c08a18daf69deedfd7f9ae20fdbd11f4ccfd24de3949506de1e4",
+ "note": "تدقيق الكتب مع أوزان المشتقات",
+ "data": [
+  "books_ar.js",
+  "books_en.js",
+  "books_fa.js",
+  "books_ps.js"
+ ]
 }

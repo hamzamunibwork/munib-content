@@ -1,16 +1,23 @@
 {
  "owner": "1bb2fc9dc8d961208d7955174a614df89df8e6056493d974fcbf57bc06198f98",
- "ver": "3",
- "url": "code/3.bin",
+ "ver": "5",
+ "url": "code/5.bin",
  "shell": "1.1.0",
- "sha": "82c6245198b73b643484ae1cb1f15e537e9e4bcae245d1df5b6c9de430012c57",
- "note": "واجهة جديدة للرئيسة، والسحب بين الدروس، وفهرس أسهل",
+ "sha": "8b4a7ffddadb3a17bd6d17f387c60fb4172223cebda49fa59c833be28d96cf66",
+ "note": "تدقيق الكتب وتصحيح النطق",
  "data": [
+  "books.js",
+  "books_fa.js",
+  "books_ps.js",
   "conv.js",
   "dict.js",
   "furuq.js",
   "phrases.js",
   "reading.js",
-  "reading_ps.js"
+  "reading_fa.js",
+  "reading_ps.js",
+  "work.js",
+  "work_fa.js",
+  "work_ps.js"
  ]
 }
