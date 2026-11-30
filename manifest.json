@@ -119,6 +119,51 @@
    "lang": "en",
    "size": 2588214,
    "url": "books/lang_arabic_en-2.bin"
+  },
+  {
+   "id": "app_guide",
+   "ver": 1,
+   "title": "التعريف بالمكتبة ودليل الاستخدام",
+   "cat": "عن المكتبة",
+   "lang": "ar",
+   "size": 240409,
+   "url": "books/app_guide-1.bin"
+  },
+  {
+   "id": "app_guide_en",
+   "ver": 1,
+   "title": "About the Library and User Guide",
+   "cat": "عن المكتبة",
+   "lang": "en",
+   "size": 230922,
+   "url": "books/app_guide_en-1.bin"
+  },
+  {
+   "id": "app_guide_fa",
+   "ver": 1,
+   "title": "معرفی کتابخانه و رهنمای استفاده",
+   "cat": "عن المكتبة",
+   "lang": "fa",
+   "size": 237411,
+   "url": "books/app_guide_fa-1.bin"
+  },
+  {
+   "id": "app_guide_ps",
+   "ver": 1,
+   "title": "د کتابتون پېژندنه او د کارولو لارښود",
+   "cat": "عن المكتبة",
+   "lang": "ps",
+   "size": 237198,
+   "url": "books/app_guide_ps-1.bin"
+  },
+  {
+   "id": "app_guide_ur",
+   "ver": 1,
+   "title": "لائبریری کا تعارف اور استعمال کی رہنمائی",
+   "cat": "عن المكتبة",
+   "lang": "ur",
+   "size": 238245,
+   "url": "books/app_guide_ur-1.bin"
   }
  ],
  "hide": [],
@@ -133,7 +178,8 @@
   "bhutvi_tafsir",
   "lang_english_ar",
   "lang_english_ps",
-  "lang_english_fa"
+  "lang_english_fa",
+  "lang_arabic_en"
  ],
  "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d",
  "codes": {
@@ -144,6 +190,9 @@
    "lang_english_ar",
    "lang_english_ps",
    "lang_english_fa"
+  ],
+  "ad15bd4c40ecc0a6c53e01e731d23225d6a292214960cd3b602ac2cdf342efdb": [
+   "lang_arabic_en"
   ]
  }
 }
