@@ -130,12 +130,20 @@
   "extra_02",
   "extra_11",
   "more_01",
-  "bhutvi_tafsir"
+  "bhutvi_tafsir",
+  "lang_english_ar",
+  "lang_english_ps",
+  "lang_english_fa"
  ],
  "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d",
  "codes": {
   "ad13c2c8e7a064ab6572b325efbb1b37b006dd26f8a43920ad077178e991b147": [
    "bhutvi_tafsir"
+  ],
+  "78fd5f1e5a3f6eef05ab8d692942fd0ff4a8f4cc0e6087026626006a7fae452d": [
+   "lang_english_ar",
+   "lang_english_ps",
+   "lang_english_fa"
   ]
  }
 }
