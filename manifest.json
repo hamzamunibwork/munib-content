@@ -3,12 +3,12 @@
  "books": [
   {
    "id": "tadrib_siyagh",
-   "ver": 1,
+   "ver": 2,
    "title": "تدريبات الصيغ والتصاريف على وزن فَعَلَ يَفْعُلُ",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 216969,
-   "url": "books/tadrib_siyagh-1.bin",
+   "size": 266898,
+   "url": "books/tadrib_siyagh-2.bin",
    "after": "jami_abwab"
   },
   {
@@ -31,12 +31,30 @@
   },
   {
    "id": "more_02",
-   "ver": 1,
+   "ver": 2,
    "title": "الصرف الميسر — المستوى الأول",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 715321,
-   "url": "books/more_02-1.bin"
+   "size": 1313087,
+   "url": "books/more_02-2.bin"
+  },
+  {
+   "id": "more_03",
+   "ver": 1,
+   "title": "الصرف الميسر — المستوى الثاني",
+   "cat": "الصرف",
+   "lang": "ar",
+   "size": 584128,
+   "url": "books/more_03-1.bin"
+  },
+  {
+   "id": "more_04",
+   "ver": 1,
+   "title": "الصرف الميسر — المستوى الثالث",
+   "cat": "الصرف",
+   "lang": "ar",
+   "size": 1867457,
+   "url": "books/more_04-1.bin"
   },
   {
    "id": "bhutvi_tafsir",
@@ -164,9 +182,20 @@
    "lang": "ur",
    "size": 238245,
    "url": "books/app_guide_ur-1.bin"
+  },
+  {
+   "id": "revlinks",
+   "ver": 1,
+   "title": "فهرس ربط الأحاديث بمتونها",
+   "cat": "عن المكتبة",
+   "lang": "ar",
+   "size": 2152846,
+   "url": "books/revlinks-1.bin"
   }
  ],
- "hide": [],
+ "hide": [
+  "revlinks"
+ ],
  "remove": [],
  "audio": {},
  "notice": null,
