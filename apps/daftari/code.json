@@ -1,8 +1,8 @@
 {
- "ver": "2",
- "url": "code/2.bin",
+ "ver": "3",
+ "url": "code/3.bin",
  "shell": "1.0.0",
- "sha": "2bf7b0247a55f3446bbbe07ba4e494d751dcb0b393e71bdddb8a0f7828c97f06",
- "note": "الخزانة حاسبة فقط",
+ "sha": "d0aca8310ac75e618bb8b1a9b7f17436fa7ac75ca1b7abd2ff98fad49cc07c7c",
+ "note": "تحديد النص ونسخ المحدد ونسخ الكل",
  "data": []
 }
