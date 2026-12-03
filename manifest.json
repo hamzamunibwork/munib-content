@@ -208,7 +208,12 @@
   "lang_english_ar",
   "lang_english_ps",
   "lang_english_fa",
-  "lang_arabic_en"
+  "lang_arabic_en",
+  "complete_47",
+  "tarjama_ps",
+  "dari",
+  "tarjama_fa",
+  "tafsir_en"
  ],
  "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d",
  "codes": {
@@ -222,6 +227,17 @@
   ],
   "ad15bd4c40ecc0a6c53e01e731d23225d6a292214960cd3b602ac2cdf342efdb": [
    "lang_arabic_en"
+  ],
+  "e0e3fcdfb0803ca538910c12042cb6232acb9e3c6db8908524aea6ed560e5334": [
+   "complete_47",
+   "tarjama_ps"
+  ],
+  "43d244581aa23a744de9d775979165eb226a80e2cce6c0d0885412c9b6a0dbdf": [
+   "dari",
+   "tarjama_fa"
+  ],
+  "30e4c02268d49ca010e3c62fcc2615da2fad4cf0c359eb8fedc0366739b34205": [
+   "tafsir_en"
   ]
  }
 }
