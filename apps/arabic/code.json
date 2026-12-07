@@ -1,10 +1,10 @@
 {
  "owner": "1bb2fc9dc8d961208d7955174a614df89df8e6056493d974fcbf57bc06198f98",
- "ver": "5",
- "url": "code/5.bin",
+ "ver": "6",
+ "url": "code/6.bin",
  "shell": "1.2.0",
- "sha": "43d5c583a466c08a18daf69deedfd7f9ae20fdbd11f4ccfd24de3949506de1e4",
- "note": "تدقيق الكتب مع أوزان المشتقات",
+ "sha": "ed89da1fcd05afb9db38c391b73ce0f8835bc2ba80ba86db01b1903989090b0b",
+ "note": "العدّاد المجهول والتحكم عن بعد (إعلان، وإلزام بالتحديث، وإيقاف)",
  "data": [
   "books_ar.js",
   "books_en.js",
