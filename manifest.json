@@ -3,40 +3,40 @@
  "books": [
   {
    "id": "tadrib_siyagh",
-   "ver": 2,
+   "ver": 3,
    "title": "تدريبات الصيغ والتصاريف على وزن فَعَلَ يَفْعُلُ",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 266898,
-   "url": "books/tadrib_siyagh-2.bin",
+   "size": 290218,
+   "url": "books/tadrib_siyagh-3.bin",
    "after": "jami_abwab"
   },
   {
    "id": "jami_abwab",
-   "ver": 2,
+   "ver": 3,
    "title": "الجامع لأبواب الصرف بشواهد الكتاب والسنة — كامل",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 27385031,
-   "url": "books/jami_abwab-2.bin"
+   "size": 24397642,
+   "url": "books/jami_abwab-3.bin"
   },
   {
    "id": "tasarif",
-   "ver": 1,
+   "ver": 2,
    "title": "جامع التصاريف في علم التصريف",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 6198561,
-   "url": "books/tasarif-1.bin"
+   "size": 5826889,
+   "url": "books/tasarif-2.bin"
   },
   {
    "id": "more_02",
-   "ver": 2,
+   "ver": 3,
    "title": "الصرف الميسر — المستوى الأول",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 1313087,
-   "url": "books/more_02-2.bin"
+   "size": 1339863,
+   "url": "books/more_02-3.bin"
   },
   {
    "id": "more_03",
