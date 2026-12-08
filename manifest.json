@@ -3,40 +3,40 @@
  "books": [
   {
    "id": "tadrib_siyagh",
-   "ver": 3,
+   "ver": 4,
    "title": "تدريبات الصيغ والتصاريف على وزن فَعَلَ يَفْعُلُ",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 290218,
-   "url": "books/tadrib_siyagh-3.bin",
+   "size": 299111,
+   "url": "books/tadrib_siyagh-4.bin",
    "after": "jami_abwab"
   },
   {
    "id": "jami_abwab",
-   "ver": 3,
+   "ver": 4,
    "title": "الجامع لأبواب الصرف بشواهد الكتاب والسنة — كامل",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 24397642,
-   "url": "books/jami_abwab-3.bin"
+   "size": 24406229,
+   "url": "books/jami_abwab-4.bin"
   },
   {
    "id": "tasarif",
-   "ver": 2,
+   "ver": 3,
    "title": "جامع التصاريف في علم التصريف",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 5826889,
-   "url": "books/tasarif-2.bin"
+   "size": 5835569,
+   "url": "books/tasarif-3.bin"
   },
   {
    "id": "more_02",
-   "ver": 3,
+   "ver": 4,
    "title": "الصرف الميسر — المستوى الأول",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 1339863,
-   "url": "books/more_02-3.bin"
+   "size": 1348543,
+   "url": "books/more_02-4.bin"
   },
   {
    "id": "more_03",
@@ -191,6 +191,33 @@
    "lang": "ar",
    "size": 2152846,
    "url": "books/revlinks-1.bin"
+  },
+  {
+   "id": "qurani_nahw",
+   "ver": 1,
+   "title": "الشواهد القرآنية على القواعد النحوية",
+   "cat": "النحو",
+   "lang": "ar",
+   "size": 482849,
+   "url": "books/qurani_nahw-1.bin"
+  },
+  {
+   "id": "qurani_trees",
+   "ver": 1,
+   "title": "تشجيرات الشواهد القرآنية على القواعد النحوية",
+   "cat": "النحو",
+   "lang": "ar",
+   "size": 409386,
+   "url": "books/qurani_trees-1.bin"
+  },
+  {
+   "id": "app_catalog",
+   "ver": 1,
+   "title": "محتويات المكتبة",
+   "cat": "عن المكتبة",
+   "lang": "ar",
+   "size": 35220,
+   "url": "books/app_catalog-1.bin"
   }
  ],
  "hide": [
