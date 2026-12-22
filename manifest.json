@@ -218,6 +218,26 @@
    "lang": "ar",
    "size": 35220,
    "url": "books/app_catalog-1.bin"
+  },
+  {
+   "id": "hikmat_ar",
+   "ver": 1,
+   "title": "تفسير حكمة القرآن",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ar",
+   "size": 62954925,
+   "url": "books/hikmat_ar-1.bin",
+   "after": "minha_trees"
+  },
+  {
+   "id": "hikmat_ps",
+   "ver": 1,
+   "title": "حکمة القرآن (پښتو)",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ps",
+   "size": 84890351,
+   "url": "books/hikmat_ps-1.bin",
+   "after": "complete_47"
   }
  ],
  "hide": [
@@ -240,7 +260,9 @@
   "tarjama_ps",
   "dari",
   "tarjama_fa",
-  "tafsir_en"
+  "tafsir_en",
+  "hikmat_ar",
+  "hikmat_ps"
  ],
  "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d",
  "codes": {
