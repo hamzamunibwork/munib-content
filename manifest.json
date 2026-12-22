@@ -238,10 +238,20 @@
    "size": 84890351,
    "url": "books/hikmat_ps-1.bin",
    "after": "complete_47"
+  },
+  {
+   "id": "numidx_hikmat",
+   "ver": 1,
+   "title": "numidx_hikmat",
+   "cat": "عن المكتبة",
+   "lang": "ar",
+   "size": 248598,
+   "url": "books/numidx_hikmat-1.bin"
   }
  ],
  "hide": [
-  "revlinks"
+  "revlinks",
+  "numidx_hikmat"
  ],
  "remove": [],
  "audio": {},
