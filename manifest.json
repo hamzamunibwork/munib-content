@@ -247,6 +247,24 @@
    "lang": "ar",
    "size": 248598,
    "url": "books/numidx_hikmat-1.bin"
+  },
+  {
+   "id": "dari",
+   "ver": 1,
+   "title": "تفسیر مختصر فارسی — کامل",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "fa",
+   "size": 64112139,
+   "url": "books/dari-1.bin"
+  },
+  {
+   "id": "tarjama_fa",
+   "ver": 1,
+   "title": "ترجمهٔ فارسی قرآن کریم",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "fa",
+   "size": 14723091,
+   "url": "books/tarjama_fa-1.bin"
   }
  ],
  "hide": [
