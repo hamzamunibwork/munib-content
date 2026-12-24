@@ -265,6 +265,26 @@
    "lang": "fa",
    "size": 14723091,
    "url": "books/tarjama_fa-1.bin"
+  },
+  {
+   "id": "mukhtasar_ar",
+   "ver": 1,
+   "title": "مختصر أحسن الكلام — كامل",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ar",
+   "size": 20593047,
+   "url": "books/mukhtasar_ar-1.bin",
+   "after": "hikmat_ar"
+  },
+  {
+   "id": "mukhtasar_ps",
+   "ver": 1,
+   "title": "مختصر أحسن الکلام (پښتو) — بشپړ",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ps",
+   "size": 35199953,
+   "url": "books/mukhtasar_ps-1.bin",
+   "after": "hikmat_ps"
   }
  ],
  "hide": [
@@ -290,7 +310,9 @@
   "tarjama_fa",
   "tafsir_en",
   "hikmat_ar",
-  "hikmat_ps"
+  "hikmat_ps",
+  "mukhtasar_ar",
+  "mukhtasar_ps"
  ],
  "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d",
  "codes": {
