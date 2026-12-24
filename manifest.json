@@ -285,6 +285,33 @@
    "size": 35199953,
    "url": "books/mukhtasar_ps-1.bin",
    "after": "hikmat_ps"
+  },
+  {
+   "id": "more_05",
+   "ver": 1,
+   "title": "الميسر سطح نخست فارسی",
+   "cat": "الصرف",
+   "lang": "fa",
+   "size": 752699,
+   "url": "books/more_05-1.bin"
+  },
+  {
+   "id": "more_06",
+   "ver": 1,
+   "title": "الميسر سطح دوم فارسی",
+   "cat": "الصرف",
+   "lang": "fa",
+   "size": 415594,
+   "url": "books/more_06-1.bin"
+  },
+  {
+   "id": "more_07",
+   "ver": 1,
+   "title": "الميسر سطح سوم فارسی",
+   "cat": "الصرف",
+   "lang": "fa",
+   "size": 979433,
+   "url": "books/more_07-1.bin"
   }
  ],
  "hide": [
