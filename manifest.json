@@ -251,7 +251,7 @@
   {
    "id": "dari",
    "ver": 1,
-   "title": "تفسیر مختصر فارسی — کامل",
+   "title": "تفسیر مختصر فارسی",
    "cat": "التفسير وعلوم القرآن",
    "lang": "fa",
    "size": 64112139,
@@ -269,7 +269,7 @@
   {
    "id": "mukhtasar_ar",
    "ver": 1,
-   "title": "مختصر أحسن الكلام — كامل",
+   "title": "مختصر أحسن الكلام",
    "cat": "التفسير وعلوم القرآن",
    "lang": "ar",
    "size": 20593047,
@@ -279,7 +279,7 @@
   {
    "id": "mukhtasar_ps",
    "ver": 1,
-   "title": "مختصر أحسن الکلام (پښتو) — بشپړ",
+   "title": "مختصر أحسن الکلام (پښتو)",
    "cat": "التفسير وعلوم القرآن",
    "lang": "ps",
    "size": 35199953,
@@ -312,11 +312,60 @@
    "lang": "fa",
    "size": 979433,
    "url": "books/more_07-1.bin"
+  },
+  {
+   "id": "bhutvi_ur",
+   "ver": 1,
+   "title": "تفسیر القرآن الکریم — حافظ عبد السلام بھٹوی (اردو)",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ur",
+   "size": 43093071,
+   "url": "books/bhutvi_ur-1.bin",
+   "after": "bhutvi_tafsir"
+  },
+  {
+   "id": "qasas_nabiyyin",
+   "ver": 1,
+   "title": "قصص النبيين للأطفال — أبو الحسن علي الحسني الندوي (نسخة الدرس)",
+   "cat": "السيرة النبوية",
+   "lang": "ar",
+   "size": 1198483,
+   "url": "books/qasas_nabiyyin-1.bin"
+  },
+  {
+   "id": "numidx_more",
+   "ver": 1,
+   "title": "numidx_more",
+   "cat": "عن المكتبة",
+   "lang": "ar",
+   "size": 1757753,
+   "url": "books/numidx_more-1.bin"
+  },
+  {
+   "id": "ahsan_ar",
+   "ver": 1,
+   "title": "أحسن الكلام",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ar",
+   "size": 46472940,
+   "url": "books/ahsan_ar-1.bin",
+   "after": "mukhtasar_ar"
+  },
+  {
+   "id": "ahsan_ps",
+   "ver": 1,
+   "title": "احسن الکلام (پښتو)",
+   "cat": "التفسير وعلوم القرآن",
+   "lang": "ps",
+   "size": 64083334,
+   "url": "books/ahsan_ps-1.bin",
+   "after": "mukhtasar_ps"
   }
  ],
  "hide": [
   "revlinks",
-  "numidx_hikmat"
+  "numidx_hikmat",
+  "numidx_more"
  ],
  "remove": [],
  "audio": {},
@@ -339,7 +388,11 @@
   "hikmat_ar",
   "hikmat_ps",
   "mukhtasar_ar",
-  "mukhtasar_ps"
+  "mukhtasar_ps",
+  "bhutvi_ur",
+  "qasas_nabiyyin",
+  "ahsan_ar",
+  "ahsan_ps"
  ],
  "owner": "d6df032ccce8ed2d72c3529c2aeabe91f9e138d4ac2376eb5f6be6da869e381d",
  "codes": {
