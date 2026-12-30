@@ -250,21 +250,21 @@
   },
   {
    "id": "dari",
-   "ver": 1,
+   "ver": 2,
    "title": "تفسیر مختصر فارسی",
    "cat": "التفسير وعلوم القرآن",
    "lang": "fa",
-   "size": 64112139,
-   "url": "books/dari-1.bin"
+   "size": 64112021,
+   "url": "books/dari-2.bin"
   },
   {
    "id": "tarjama_fa",
-   "ver": 1,
+   "ver": 2,
    "title": "ترجمهٔ فارسی قرآن کریم",
    "cat": "التفسير وعلوم القرآن",
    "lang": "fa",
-   "size": 14723091,
-   "url": "books/tarjama_fa-1.bin"
+   "size": 14723067,
+   "url": "books/tarjama_fa-2.bin"
   },
   {
    "id": "mukhtasar_ar",
