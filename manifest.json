@@ -3,12 +3,12 @@
  "books": [
   {
    "id": "tadrib_siyagh",
-   "ver": 4,
+   "ver": 5,
    "title": "تدريبات الصيغ والتصاريف على وزن فَعَلَ يَفْعُلُ",
    "cat": "الصرف",
    "lang": "ar",
-   "size": 299111,
-   "url": "books/tadrib_siyagh-4.bin",
+   "size": 1749897,
+   "url": "books/tadrib_siyagh-5.bin",
    "after": "jami_abwab"
   },
   {
